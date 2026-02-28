@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<lsccip:ip xmlns:lsccip="http://www.latticesemi.com/XMLSchema/Radiant/ip" xmlns:xi="http://www.w3.org/2001/XInclude" version="2.0" platform="Propel" platform_version="2025.2">
+    <lsccip:general>
+        <lsccip:vendor>luanmenezesdev</lsccip:vendor>
+        <lsccip:library>ip</lsccip:library>
+        <lsccip:name>GPIO_Passthrough</lsccip:name>
+        <lsccip:display_name>GPIO Passthrough</lsccip:display_name>
+        <lsccip:version>1.0.0</lsccip:version>
+        <lsccip:category />
+        <lsccip:min_radiant_version>2025.2</lsccip:min_radiant_version>
+        <lsccip:min_esi_version>2025.2</lsccip:min_esi_version>
+        <lsccip:supported_products>
+            <lsccip:supported_family name="*" />
+            <lsccip:supported_family name="ECP5U">
+                <lsccip:supported_device name="LFE5U-45F" />
+            </lsccip:supported_family>
+        </lsccip:supported_products>
+        <lsccip:supported_platforms>
+            <lsccip:supported_platform name="esi" />
+        </lsccip:supported_platforms>
+    </lsccip:general>
+    <lsccip:settings>
+        <lsccip:setting id="__dummy__"
+                        type="param"
+                        value_type="string"
+                        conn_mod="gpio_passthrough"
+                        hidden="True"
+         />
+    </lsccip:settings>
+    <lsccip:ports>
+        <lsccip:port name="gpio_io"
+                     dir="inout"
+                     conn_mod="gpio_passthrough"
+                     range="(7,0)"
+         />
+    </lsccip:ports>
+    <lsccip:outFileConfigs>
+        <lsccip:fileConfig name="wrapper" rtl_seq="gpio_passthrough.v" />
+    </lsccip:outFileConfigs>
+</lsccip:ip>

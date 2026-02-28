@@ -1,0 +1,133 @@
+########################################
+# ===== SISTEMA / IDE =====
+########################################
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# VSCode
+.vscode/
+
+# Eclipse / CDT
+.cproject
+.project
+.settings/
+
+########################################
+# ===== DIAMOND / LATTICE BUILD =====
+########################################
+
+impl1/
+*.tcr
+*_tcr.dir/
+*.dmp
+*.log
+*.jou
+*.str
+*.bit
+*.bin
+*.jed
+*.ngo
+*.ngd
+*.ncd
+*.srr
+*.srs
+*.srp
+*.srd
+*.srm
+*.srf
+*.srs.db
+*.srr.db
+*.mrp
+*.par
+*.pad
+*.pt
+*.bgn
+*.edi
+*.fse
+*.fdep
+*.gyd
+*.html
+*.xml.bak
+stdout*
+automake.log
+run_options.txt
+scratchproject.prs
+version.log
+key_out.txt
+*.areasrr
+*.asd
+*.cam
+*.hrr
+*.tlg
+*.tlg.db
+*.plg
+
+syntmp/
+synlog/
+synwork/
+backup/
+dm/
+
+########################################
+# ===== IP PACKAGER CACHE =====
+########################################
+
+IPs/**/.dirlock
+IPs/**/.hdlParseResult
+IPs/**/.previewResult/
+
+########################################
+# ===== SoC AUTO-GENERATED LIBS =====
+########################################
+
+.lib/
+lib/
+
+########################################
+# ===== RISC-V FIRMWARE BUILD =====
+########################################
+
+soc_riscv_firmware/Debug/
+*.elf
+*.map
+*.lst
+*.mem
+*.bin
+
+########################################
+# ===== PICO SDK BUILD =====
+########################################
+
+bitdoglab_firmware/build/
+*.uf2
+*.hex
+*.dis
+
+########################################
+# ===== CMAKE / NINJA =====
+########################################
+
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+build.ninja
+.ninja_deps
+.ninja_log
+compile_commands.json
+
+########################################
+# ===== TEMP / LOCK =====
+########################################
+
+*.lock
+sbx.lock
+*.db
+*.bak
+
+########################################
+# ===== RECOVERY =====
+########################################
+
+.recovery/
